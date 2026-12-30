@@ -32,6 +32,9 @@ def apply_review(records, ledger):
         entry = reviews[sample]
         fingerprint = sha256((original["email_subject"] + "\n" + original["email_body"]).encode("utf-8")).hexdigest()
         require(entry["source_email_sha256"] == fingerprint, f"{sample}: review predates the current email")
+        source_record = json.dumps(original, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+        require(entry["source_record_sha256"] == sha256(source_record.encode("utf-8")).hexdigest(),
+                f"{sample}: review predates the current source record")
         require(entry["reviewer"] == "Codex AI assistant" and
                 entry["review_status"] == "ai_reviewed_pending_human", f"{sample}: check reviewer attribution")
         require(entry["selected_resume_evidence"] == original["supported_facts"],

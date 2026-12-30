@@ -19,7 +19,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "58c20651f585ee97f9c35e242c64ec9c4927eee3f4dcc52eb740200a3bd90900"
   },
   {
     "sample_id": "C01-J02",
@@ -40,7 +41,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "832f482a1bac64c79ba79c5083066ea0bf3b60572f31514744257b14c0d8e4aa"
   },
   {
     "sample_id": "C01-J03",
@@ -61,7 +63,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "86010bdaf5504c3bf0a47da856ffd6655603f4be414657073a691436e7903d91"
   },
   {
     "sample_id": "C02-J04",
@@ -91,7 +94,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "ecc6cc97961ac9bf00de571de57c2169b585cd0ffeba5eefae76123d311f000a"
   },
   {
     "sample_id": "C02-J05",
@@ -120,7 +124,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "e548eb77de5e83ff069e5e0ae4a2dced944c20c8a8fc8c1dacdd2ce3a80ba1f0"
   },
   {
     "sample_id": "C02-J06",
@@ -141,7 +146,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "d9950b6a35038757ec6da40a5f75c0134ecc14bdba2d99d2bb7811181e5b1370"
   },
   {
     "sample_id": "C03-J07",
@@ -163,7 +169,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "d082c737f0d248361f154030677fef9928a1b805048607aead57e6f5e64694ac"
   },
   {
     "sample_id": "C03-J08",
@@ -184,7 +191,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "3e1cc669cd733137049a62b12fb21c42c599a953dc07de4bbc35d8857c53d888"
   },
   {
     "sample_id": "C03-J09",
@@ -205,7 +213,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "df80376e3811e754fab557eefefa9fce19120ff7428ad3e60c816192831be136"
   },
   {
     "sample_id": "C04-J10",
@@ -227,7 +236,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "08828ecc16088041c9ea4b339b3c1ef723e73edf5395bc0e90107e2375587916"
   },
   {
     "sample_id": "C04-J11",
@@ -248,7 +258,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "624a1c4884094bef3be8dc952106acf848e833b37f4b94a76b752e4ad8e6de88"
   },
   {
     "sample_id": "C04-J12",
@@ -269,7 +280,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "79a9f0a8beb6d094b79831d6504dffca6bcad929981cb496a84ac443c630b2ca"
   },
   {
     "sample_id": "C05-J13",
@@ -299,7 +311,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "b71b699b66f4f4a01e3b84f884502938cca9a2bb897697f754fec09340bf6057"
   },
   {
     "sample_id": "C05-J14",
@@ -320,7 +333,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "63ac5cae15d8a2a9cf267d2136cb71add4db88b9f0f694fede8110b9b2c7adae"
   },
   {
     "sample_id": "C05-J15",
@@ -341,7 +355,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "e988da404416e03e33aee376505be8cdc5eb608ff26d070ced343f60bf28c153"
   },
   {
     "sample_id": "C06-J16",
@@ -371,7 +386,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "e88df6823459d7b480645f369f69b8e51795f91c7bb6a7f9a54ab3e27243e52f"
   },
   {
     "sample_id": "C06-J17",
@@ -392,7 +408,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "687c184b5e0c484f9d0d653c0ad850a7001e2945d613a52347d03d41c0c08f1f"
   },
   {
     "sample_id": "C06-J18",
@@ -413,7 +430,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "93323885c29760d401f87333b9cb799a83372a344601e84a5c84cccc7a9d1863"
   },
   {
     "sample_id": "C07-J19",
@@ -443,7 +461,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "4536707b702c550816b0b9606f39b700c318edb9e4c5bfe366df494da7734929"
   },
   {
     "sample_id": "C07-J20",
@@ -472,7 +491,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "3a69cd00055697622fb43ee5709815eca0cbf5544380de84fb667ae78ccb04ea"
   },
   {
     "sample_id": "C07-J21",
@@ -501,7 +521,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "1b6a4ddd02d516a33982e9ad6f24cc52511721ad8363ff654489756e6dbd2b7a"
   },
   {
     "sample_id": "C08-J22",
@@ -523,7 +544,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "0a9e9fdd8218e655a70c011866bf78b8e783a5526212f801c6a989a094bc7ea0"
   },
   {
     "sample_id": "C08-J23",
@@ -544,7 +566,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "c65c47314bc31403d64376181ee57ded905da02ccaf8fb23e9ab11a049705109"
   },
   {
     "sample_id": "C08-J24",
@@ -573,7 +596,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "2916a78aef5227e31eed0e8a81d9132fc23d5799f4a8dd40ed9d339846b17d5b"
   },
   {
     "sample_id": "C09-J25",
@@ -603,7 +627,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "1169137013de3dfe02d353efef55103f12bed5b52098aaeb29e573ddf74e1a57"
   },
   {
     "sample_id": "C09-J26",
@@ -632,7 +657,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "e4468343298e8b6b8341b8937691abd6c1e99684366112e314f639fc3a1a1a61"
   },
   {
     "sample_id": "C09-J27",
@@ -661,7 +687,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "9b71889911577e4c02e7e53c2b8a9896df4ab2e13250bb92f35738f610599900"
   },
   {
     "sample_id": "C10-J28",
@@ -683,7 +710,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "0e3cff1df2e810cbe103925cd65b0f7a893cbaca76178a7c600db398fcf164d1"
   },
   {
     "sample_id": "C10-J29",
@@ -712,7 +740,8 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "6621337c2bf9c4ab1e9976663760b3088f628b6337d63f8daf0b38f70185a25b"
   },
   {
     "sample_id": "C10-J30",
@@ -733,6 +762,7 @@
       "professional_tone": "pass",
       "clear_next_action": "pass",
       "conciseness": "pass"
-    }
+    },
+    "source_record_sha256": "a31a2b56a26caa78fe2410e4d2c5cb86fa91ea5ca116f6541acf6ab58b6d12bf"
   }
 ]
