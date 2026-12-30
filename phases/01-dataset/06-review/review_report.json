@@ -1,0 +1,33 @@
+{
+  "review_pass": "careerpilot-ai-editorial-review-v1",
+  "reviewer": "Codex AI assistant",
+  "source": "../03-cleaning/pilot.cleaned.jsonl",
+  "source_sha256": "ed2e489aebfd5f9f5497574ca3419871b70bc2744927abc74b713749856bfb74",
+  "ledger_sha256": "1564b8c1d82c19a26d757d1edc3dd6ddbd9e3b6fff4c6b72c95d9c55ff39a048",
+  "rubric_sha256": "909613ecb95d70b788303ea75326b519915d47dbed6b4064bb2ae68c868b3bdc",
+  "system_prompt_sha256": "422d73f739d72ce50c489d2ec1bc5ae2f094c39b862bf8ddb4064d0ebf7c6f30",
+  "reviewed_sha256": "17d2811c78f0ade119db6cb3795332845a5c00ca8524dc6fe66bda3dde0b4913",
+  "instructions_sha256": "d7b57a3939fc5a365c5b3ba4939b214dbecc8070af1ca97a7326053b57fc010d",
+  "examples": 30,
+  "decisions": {
+    "retain": 18,
+    "revise": 12
+  },
+  "finding_types": {
+    "claim_precision": 1,
+    "leadership_precision": 1,
+    "unverified_artifact": 1,
+    "unverified_employer_practice": 2,
+    "unverified_feature_scope": 1,
+    "unverified_process": 5,
+    "unverified_working_relationship": 1
+  },
+  "human_approval": "pending",
+  "review_status_counts": {
+    "draft_pending_human_review": 30
+  },
+  "split_counts": {
+    "unassigned": 30
+  },
+  "scope": "Source-relative factual and editorial review by one AI reviewer"
+}

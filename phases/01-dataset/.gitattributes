@@ -6,3 +6,8 @@
 05-instructions/system_prompt.txt text eol=lf
 05-instructions/instructions.jsonl text eol=lf
 05-instructions/manifest.json text eol=lf
+06-review/rubric.md text eol=lf
+06-review/review_ledger.json text eol=lf
+06-review/pilot.reviewed.jsonl text eol=lf
+06-review/instructions.reviewed.jsonl text eol=lf
+06-review/review_report.json text eol=lf
