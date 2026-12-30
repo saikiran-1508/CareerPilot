@@ -1,0 +1,102 @@
+[
+  {
+    "candidate_id": "C01",
+    "name": "Mira Sen",
+    "category": "fresher",
+    "background": "BSc in computer science",
+    "facts": [
+      "For my library capstone I built a Python and SQLite API for book loans.",
+      "I wrote pytest cases for overdue returns and documented the endpoints."
+    ]
+  },
+  {
+    "candidate_id": "C02",
+    "name": "Leo Marr",
+    "category": "fresher",
+    "background": "Diploma in graphic design",
+    "facts": [
+      "I redesigned a fictional cinema's booking flow in Figma for my final project.",
+      "I watched five classmates try the prototype and revised the seat-selection screen."
+    ]
+  },
+  {
+    "candidate_id": "C03",
+    "name": "Nila Rao",
+    "category": "fresher",
+    "background": "BSc in statistics",
+    "facts": [
+      "I cleaned a public rainfall table with pandas and charted monthly totals.",
+      "I used SQL joins to reconcile station identifiers for a class report."
+    ]
+  },
+  {
+    "candidate_id": "C04",
+    "name": "Eli Vale",
+    "category": "fresher",
+    "background": "BEng in electronics",
+    "facts": [
+      "I assembled an Arduino temperature logger and wrote its sensor loop in C++.",
+      "I compared the readings against a reference thermometer and recorded the differences."
+    ]
+  },
+  {
+    "candidate_id": "C05",
+    "name": "Ada Noor",
+    "category": "junior",
+    "background": "Junior support analyst at Hazel Desk",
+    "facts": [
+      "I triage account-access tickets and write troubleshooting guides.",
+      "I query ticket records in SQL to find recurring password-reset issues."
+    ]
+  },
+  {
+    "candidate_id": "C06",
+    "name": "Ben Arden",
+    "category": "junior",
+    "background": "QA associate at Lantern Loom",
+    "facts": [
+      "I maintain Playwright tests for a browser checkout flow.",
+      "I reproduce payment failures and document the steps for developers."
+    ]
+  },
+  {
+    "candidate_id": "C07",
+    "name": "Suri Bell",
+    "category": "junior",
+    "background": "Inventory coordinator at Copper Meadow",
+    "facts": [
+      "I reconcile warehouse counts in Excel and investigate discrepancies with receiving staff.",
+      "I built a pivot-table report to flag late supplier shipments."
+    ]
+  },
+  {
+    "candidate_id": "C08",
+    "name": "Imani Reed",
+    "category": "experienced",
+    "background": "Data engineer at Brook Ledger",
+    "facts": [
+      "I maintain Airflow schedules for nightly billing data and diagnose failed runs.",
+      "I wrote SQL reconciliation checks for invoices and mentored two analysts on incident reviews."
+    ]
+  },
+  {
+    "candidate_id": "C09",
+    "name": "Owen Pell",
+    "category": "experienced",
+    "background": "Technical editor at Wren Mill",
+    "facts": [
+      "I maintain API tutorials and test the Python examples before release.",
+      "I coordinate documentation reviews with engineers and edit release notes."
+    ]
+  },
+  {
+    "candidate_id": "C10",
+    "name": "Tara Lin",
+    "category": "career_switcher",
+    "background": "Former teacher moving into software development",
+    "facts": [
+      "I taught algebra and wrote practice materials for mixed-ability classes.",
+      "I built a JavaScript fraction quiz with keyboard navigation and tested it with students."
+    ]
+  }
+]
