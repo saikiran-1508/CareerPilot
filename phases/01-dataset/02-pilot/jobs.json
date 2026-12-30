@@ -1,0 +1,402 @@
+[
+  {
+    "job_id": "J01",
+    "candidate_id": "C01",
+    "company": "Elm Quay",
+    "role": "Graduate API Developer",
+    "work": "Build a library circulation service and document the behavior of its endpoints.",
+    "required": "Python API development and automated testing",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J02",
+    "candidate_id": "C01",
+    "company": "Finch Acre",
+    "role": "Database Assistant",
+    "work": "Help reconcile lending records and build monthly reports for branch managers.",
+    "required": "SQL and monthly reporting",
+    "match_strength": "partial",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "monthly reporting"
+  },
+  {
+    "job_id": "J03",
+    "candidate_id": "C01",
+    "company": "Larch Signal",
+    "role": "Cloud Platform Lead",
+    "work": "Lead the operation of a cloud platform for public services.",
+    "required": "production AWS operations and on-call leadership",
+    "match_strength": "weak",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "production AWS operations and on-call leadership"
+  },
+  {
+    "job_id": "J04",
+    "candidate_id": "C02",
+    "company": "Mint Balcony",
+    "role": "Junior Product Designer",
+    "work": "Improve the flow customers use to book tickets and observe usability sessions.",
+    "required": "Figma prototyping and usability observation",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J05",
+    "candidate_id": "C02",
+    "company": "Cedar Screen",
+    "role": "Design Research Assistant",
+    "work": "Run prototype sessions and conduct field interviews with venue staff.",
+    "required": "prototype testing and field interviewing",
+    "match_strength": "partial",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "field interviewing"
+  },
+  {
+    "job_id": "J06",
+    "candidate_id": "C02",
+    "company": "Rill Arcade",
+    "role": "Rendering Engineer",
+    "work": "Develop real-time lighting tools for an interactive venue simulator.",
+    "required": "GPU programming and shader development",
+    "match_strength": "weak",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "GPU programming and shader development"
+  },
+  {
+    "job_id": "J07",
+    "candidate_id": "C03",
+    "company": "Heron Gauge",
+    "role": "Junior Data Analyst",
+    "work": "Prepare station data for a monthly environmental bulletin.",
+    "required": "pandas data cleaning and SQL joins",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J08",
+    "candidate_id": "C03",
+    "company": "Mist Valley",
+    "role": "Reporting Associate",
+    "work": "Publish monthly trend charts in a Power BI dashboard.",
+    "required": "trend visualization and Power BI",
+    "match_strength": "partial",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "Power BI"
+  },
+  {
+    "job_id": "J09",
+    "candidate_id": "C03",
+    "company": "Pearl Estuary",
+    "role": "Forecasting Scientist",
+    "work": "Design forecasting models for river catchments and assess uncertainty.",
+    "required": "time-series forecasting and Bayesian modeling",
+    "match_strength": "weak",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "time-series forecasting and Bayesian modeling"
+  },
+  {
+    "job_id": "J10",
+    "candidate_id": "C04",
+    "company": "Bramble Current",
+    "role": "Electronics Test Assistant",
+    "work": "Collect temperature readings and compare devices against a reference instrument.",
+    "required": "microcontroller programming and sensor testing",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J11",
+    "candidate_id": "C04",
+    "company": "Amber Gauge",
+    "role": "Firmware Technician",
+    "work": "Maintain embedded sensor loops and debug timing faults with an oscilloscope.",
+    "required": "embedded C++ and oscilloscope debugging",
+    "match_strength": "partial",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "oscilloscope debugging"
+  },
+  {
+    "job_id": "J12",
+    "candidate_id": "C04",
+    "company": "Ochre Relay",
+    "role": "RF Systems Engineer",
+    "work": "Design antenna arrays and model their behavior for remote sensors.",
+    "required": "antenna design and RF simulation",
+    "match_strength": "weak",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "antenna design and RF simulation"
+  },
+  {
+    "job_id": "J13",
+    "candidate_id": "C05",
+    "company": "Pine Kiosk",
+    "role": "Support Analyst",
+    "work": "Resolve login tickets and maintain a searchable troubleshooting guide.",
+    "required": "account-access support and technical writing",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J14",
+    "candidate_id": "C05",
+    "company": "Spruce Counter",
+    "role": "Support Operations Analyst",
+    "work": "Analyze recurring support requests and maintain a Looker dashboard.",
+    "required": "SQL analysis and Looker",
+    "match_strength": "partial",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "Looker"
+  },
+  {
+    "job_id": "J15",
+    "candidate_id": "C05",
+    "company": "Clover Wharf",
+    "role": "Identity Architect",
+    "work": "Design enterprise identity integrations and set architecture standards.",
+    "required": "SAML architecture and enterprise design leadership",
+    "match_strength": "weak",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "SAML architecture and enterprise design leadership"
+  },
+  {
+    "job_id": "J16",
+    "candidate_id": "C06",
+    "company": "Reed Basket",
+    "role": "QA Automation Engineer",
+    "work": "Test checkout changes and give developers reproducible bug reports.",
+    "required": "Playwright and defect reproduction",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J17",
+    "candidate_id": "C06",
+    "company": "Alder Parcel",
+    "role": "Mobile QA Analyst",
+    "work": "Reproduce payment issues and automate native mobile checkout tests.",
+    "required": "defect reproduction and Appium",
+    "match_strength": "partial",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "Appium"
+  },
+  {
+    "job_id": "J18",
+    "candidate_id": "C06",
+    "company": "Coral Dial",
+    "role": "Payments Controller",
+    "work": "Own financial close for card payments and prepare audit evidence.",
+    "required": "financial close ownership and audit preparation",
+    "match_strength": "weak",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "financial close ownership and audit preparation"
+  },
+  {
+    "job_id": "J19",
+    "candidate_id": "C07",
+    "company": "Flint Orchard",
+    "role": "Inventory Analyst",
+    "work": "Reconcile stock counts and track overdue deliveries for purchasing.",
+    "required": "inventory reconciliation and Excel reporting",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J20",
+    "candidate_id": "C07",
+    "company": "Moss Depot",
+    "role": "Procurement Coordinator",
+    "work": "Monitor late deliveries and negotiate supplier contracts.",
+    "required": "supplier reporting and contract negotiation",
+    "match_strength": "partial",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "contract negotiation"
+  },
+  {
+    "job_id": "J21",
+    "candidate_id": "C07",
+    "company": "Birch Ferry",
+    "role": "Logistics Network Planner",
+    "work": "Model transport routes and optimize warehouse placement.",
+    "required": "route optimization and network modeling",
+    "match_strength": "weak",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "route optimization and network modeling"
+  },
+  {
+    "job_id": "J22",
+    "candidate_id": "C08",
+    "company": "Vale Invoice",
+    "role": "Billing Data Engineer",
+    "work": "Keep billing pipelines reliable and reconcile invoice totals.",
+    "required": "Airflow operations and SQL reconciliation",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J23",
+    "candidate_id": "C08",
+    "company": "Slate Meter",
+    "role": "Streaming Data Engineer",
+    "work": "Own batch orchestration and build event streams for meter readings.",
+    "required": "Airflow and Kafka",
+    "match_strength": "partial",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "Kafka"
+  },
+  {
+    "job_id": "J24",
+    "candidate_id": "C08",
+    "company": "Marsh Loom",
+    "role": "Analytics Director",
+    "work": "Set a department budget and manage a team of engineering managers.",
+    "required": "budget ownership and managing managers",
+    "match_strength": "weak",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "budget ownership and managing managers"
+  },
+  {
+    "job_id": "J25",
+    "candidate_id": "C09",
+    "company": "Wicker Stack",
+    "role": "Developer Documentation Editor",
+    "work": "Maintain tested Python examples and publish release documentation.",
+    "required": "Python tutorial testing and release editing",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J26",
+    "candidate_id": "C09",
+    "company": "Lime Folio",
+    "role": "Developer Educator",
+    "work": "Write API lessons and lead live developer workshops.",
+    "required": "API tutorial writing and live workshop facilitation",
+    "match_strength": "partial",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "live workshop facilitation"
+  },
+  {
+    "job_id": "J27",
+    "candidate_id": "C09",
+    "company": "Rowan Index",
+    "role": "Compiler Engineer",
+    "work": "Build an optimizer for a programming language and maintain its intermediate representation.",
+    "required": "compiler optimization and intermediate representation design",
+    "match_strength": "weak",
+    "evidence_indices": [
+      1
+    ],
+    "evidence_gap": "compiler optimization and intermediate representation design"
+  },
+  {
+    "job_id": "J28",
+    "candidate_id": "C10",
+    "company": "Sum Grove",
+    "role": "Learning Content Developer",
+    "work": "Build interactive arithmetic exercises for learners with varied needs.",
+    "required": "math instruction and interactive JavaScript development",
+    "match_strength": "strong",
+    "evidence_indices": [
+      1,
+      2
+    ],
+    "evidence_gap": null
+  },
+  {
+    "job_id": "J29",
+    "candidate_id": "C10",
+    "company": "Tern Lesson",
+    "role": "Junior Frontend Developer",
+    "work": "Improve keyboard navigation and deliver new exercises in React.",
+    "required": "accessible JavaScript and React",
+    "match_strength": "partial",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "React"
+  },
+  {
+    "job_id": "J30",
+    "candidate_id": "C10",
+    "company": "Kite Slate",
+    "role": "Learning Platform SRE",
+    "work": "Operate a learning platform and manage recovery during incidents.",
+    "required": "Kubernetes operations and incident command",
+    "match_strength": "weak",
+    "evidence_indices": [
+      2
+    ],
+    "evidence_gap": "Kubernetes operations and incident command"
+  }
+]
