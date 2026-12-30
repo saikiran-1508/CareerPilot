@@ -22,13 +22,7 @@ We cleaned a working copy of the 30 applications and checked for formatting chan
 
 ## 1.4 · Define the fields
 
-| Group | Suggested fields | Reason |
-| --- | --- | --- |
-| Identity | sample_id, candidate_id, job_id | Track examples and split related cases together |
-| Inputs | resume_text, job_description, email_type, tone | Give the writer the same information a user would supply |
-| Reference | email_subject, email_body | Store one reviewed response |
-| Review | supported_facts, unsupported_claims, review_status | Check factuality against the source |
-| History | data_source, split | Document where a row came from and whether it can enter training |
+All 30 cleaned records passed the v1 schema and consistency checks. Each application has 18 required fields, including a reference subject and body, the selected résumé facts, and a nullable evidence gap. The lesson explains each field and shows how to diagnose and repair a validation error. [Phase 1.4 notes](04-schema/NOTES.md) · [Machine-readable schema](04-schema/pilot-record.v1.schema.json)
 
 ## 1.5 · Prepare instructions
 

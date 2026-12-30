@@ -6,6 +6,8 @@ An AI engineering learning project about writing short, truthful job application
 
 ## What we found so far
 
+Phase 1.4 defines and validates the 18 fields in a cleaned pilot application. Use the field guide to inspect a real record and try the validator on a deliberately incomplete match annotation. [Phase 1.4 learning notes](phases/01-dataset/04-schema/NOTES.md)
+
 Phase 1.3 provides a cleaned working copy and a before-and-after audit of all 30 applications. Run the lesson to reproduce the audit and practice cleaning an example. [Phase 1.3 learning notes](phases/01-dataset/03-cleaning/NOTES.md)
 
 Phase 1.2 contains 30 original fictional application examples. Follow one candidate across three openings, rebuild the dataset and check your results. [Phase 1.2 learning notes](phases/01-dataset/02-pilot/NOTES.md)
@@ -16,7 +18,7 @@ We will use this snapshot for exploration. Training and testing require reviewed
 
 ## Learning path
 
-Each numbered folder contains a guide, an exercise and a way to check your understanding. Phases 1.1 through 1.3 include reproducible results.
+Each numbered folder contains a guide, an exercise and a way to check your understanding. Phases 1.1 through 1.4 include reproducible results.
 
 | Guide | What you will learn | Progress |
 | --- | --- | --- |
