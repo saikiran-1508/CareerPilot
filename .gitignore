@@ -1,0 +1,7 @@
+# Keep third-party data local. The Phase 1.1 notebook can fetch the pinned files.
+/data/raw/
+.ipynb_checkpoints/
+/.venv/
+__pycache__/
+/data/private/
+.env
