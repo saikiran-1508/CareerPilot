@@ -1,0 +1,152 @@
+[
+  {
+    "job_id": "J01",
+    "opening": "I'm applying for the {role} role at {company}. The library circulation work is close to my capstone project.",
+    "closing": "Could we discuss how I would test a change to the loan-renewal endpoint?"
+  },
+  {
+    "job_id": "J02",
+    "opening": "The {role} opening at {company} caught my attention because of its focus on lending records.",
+    "closing": "I'd welcome the chance to walk through the loan records behind my project and learn how your branches use the monthly reports."
+  },
+  {
+    "job_id": "J03",
+    "opening": "I saw the {role} opening at {company} and wanted to introduce myself to the team.",
+    "closing": "My experience so far is at project level. Would you consider an applicant with this testing background for the advertised position?"
+  },
+  {
+    "job_id": "J04",
+    "opening": "I'd like to be considered for the {role} position at {company}, particularly the work on ticket booking.",
+    "closing": "I'd be happy to show you the before-and-after seat maps and explain what changed after the sessions."
+  },
+  {
+    "job_id": "J05",
+    "opening": "I'm interested in the {role} opening at {company} and its prototype sessions.",
+    "closing": "I'd like to discuss how I prepared the prototype sessions and how your researchers approach interviews with venue staff."
+  },
+  {
+    "job_id": "J06",
+    "opening": "I came across the {role} vacancy at {company} while looking for work on interactive venues.",
+    "closing": "My experience is in interface design. Would the team consider that background for the rendering role, given its focus on interactive venues?"
+  },
+  {
+    "job_id": "J07",
+    "opening": "I would like to apply for the {role} position at {company}. Your environmental bulletin draws on the kinds of records I worked with at university.",
+    "closing": "I'd welcome a conversation about how to keep station records consistent from one bulletin to the next."
+  },
+  {
+    "job_id": "J08",
+    "opening": "I'm writing about the {role} position at {company} and its monthly trend charts.",
+    "closing": "I'd be glad to share the rainfall charts and discuss how you present changes across reporting periods."
+  },
+  {
+    "job_id": "J09",
+    "opening": "The {role} posting at {company} interested me because of your work with environmental observations.",
+    "closing": "I would welcome a discussion about whether my experience preparing rainfall observations could contribute to the forecasting work."
+  },
+  {
+    "job_id": "J10",
+    "opening": "I'm applying for the {role} position at {company}. I especially enjoyed the sensor comparison part of my electronics project.",
+    "closing": "Could I walk you through how I recorded discrepancies between the two instruments?"
+  },
+  {
+    "job_id": "J11",
+    "opening": "I'd like to apply for the {role} opening at {company} and contribute to your embedded sensor work.",
+    "closing": "I'd like to discuss the sensor loop and learn how your technicians investigate intermittent timing faults."
+  },
+  {
+    "job_id": "J12",
+    "opening": "I read about the {role} position at {company} while looking for electronics testing work.",
+    "closing": "My testing experience has been with temperature sensors. Would that instrument-testing background be relevant to your RF opening?"
+  },
+  {
+    "job_id": "J13",
+    "opening": "I'd like to apply for the {role} position at {company}. The mix of ticket handling and documentation fits my current work.",
+    "closing": "I'd be glad to discuss how I decide which recurring access questions need a new troubleshooting guide."
+  },
+  {
+    "job_id": "J14",
+    "opening": "I'm interested in the {role} position at {company} because your team studies recurring requests.",
+    "closing": "I'd like to hear which patterns your analysts look for when a support queue grows."
+  },
+  {
+    "job_id": "J15",
+    "opening": "I saw the {role} opening at {company}. My current work brings me into contact with identity issues from the user's side.",
+    "closing": "My experience with access issues comes from user support. I would welcome your view on whether that background could contribute to the advertised architecture role."
+  },
+  {
+    "job_id": "J16",
+    "opening": "I'm applying for the {role} position at {company}, where I could put my checkout testing experience to use.",
+    "closing": "I'd be happy to explain how I turn a failed checkout into a test a developer can repeat."
+  },
+  {
+    "job_id": "J17",
+    "opening": "I'd like to apply for the {role} opening at {company}. Investigating payment defects is the part of the posting closest to my experience.",
+    "closing": "Could we discuss how your mobile team hands off payment defects for investigation?"
+  },
+  {
+    "job_id": "J18",
+    "opening": "I read the {role} announcement at {company} while looking into your payments team.",
+    "closing": "My payments experience is in testing. Would that perspective be relevant to your controller opening?"
+  },
+  {
+    "job_id": "J19",
+    "opening": "The {role} position at {company} interests me because it combines stock reconciliation with delivery reporting.",
+    "closing": "I'd welcome the chance to explain how I distinguish a receiving error from a late shipment."
+  },
+  {
+    "job_id": "J20",
+    "opening": "I'm applying for the {role} position at {company}. I would bring experience tracking supplier delays.",
+    "closing": "I'd be glad to discuss how I surface delivery delays for colleagues who work directly with suppliers."
+  },
+  {
+    "job_id": "J21",
+    "opening": "I came across the {role} position at {company} while exploring warehouse planning opportunities.",
+    "closing": "My experience is in warehouse operations. Could we discuss how the advertised planning role uses stock-count discrepancies in its decisions?"
+  },
+  {
+    "job_id": "J22",
+    "opening": "I'd like to apply for the {role} opening at {company}. Working on billing reliability is a close fit with my current responsibilities.",
+    "closing": "I'd like to discuss how your team investigates discrepancies after a billing run."
+  },
+  {
+    "job_id": "J23",
+    "opening": "I'm interested in the {role} position at {company}, particularly the batch orchestration work.",
+    "closing": "I'd welcome a conversation about the batch portion of your meter pipeline and how it connects to the event stream."
+  },
+  {
+    "job_id": "J24",
+    "opening": "I read the {role} posting at {company} and wanted to introduce myself to your analytics group.",
+    "closing": "My leadership experience comes from mentoring analysts. I would welcome a conversation about how that experience fits the responsibilities of the advertised role."
+  },
+  {
+    "job_id": "J25",
+    "opening": "I'm applying for the {role} position at {company}. Testing tutorials before release is a responsibility I particularly enjoy.",
+    "closing": "I'd be happy to describe how I check a tutorial against the version documented in a release."
+  },
+  {
+    "job_id": "J26",
+    "opening": "The {role} position at {company} caught my attention because your lessons start with API examples.",
+    "closing": "I'd like to discuss how you choose examples for API lessons and adapt them for workshop participants."
+  },
+  {
+    "job_id": "J27",
+    "opening": "I read the {role} posting at {company} while looking into the tools your language team builds.",
+    "closing": "My experience with programming languages comes from testing their examples. Could we discuss whether that perspective would be useful in the compiler role?"
+  },
+  {
+    "job_id": "J28",
+    "opening": "I'd like to apply for the {role} position at {company}. The arithmetic exercises bring together teaching and my recent development work.",
+    "closing": "I'd be glad to walk through the fraction quiz and explain how students used its keyboard controls."
+  },
+  {
+    "job_id": "J29",
+    "opening": "I'm applying for the {role} position at {company}. The emphasis on keyboard navigation drew me to this opening.",
+    "closing": "I'd welcome the chance to show how a learner can complete the quiz using only the keyboard."
+  },
+  {
+    "job_id": "J30",
+    "opening": "I saw the {role} opening at {company} and was interested in how your platform supports students.",
+    "closing": "My experience so far is on the learning-application side. Would the platform team consider that background for this opening?"
+  }
+]
