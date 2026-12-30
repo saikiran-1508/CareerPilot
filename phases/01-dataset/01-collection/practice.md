@@ -1,6 +1,6 @@
 # Practice · Repeat the analysis yourself
 
-[Back to the walkthrough](README.md)
+[Back to the walkthrough](NOTES.md)
 
 Run the six notebook cells first. Make a new cell with the **+** button for each exercise. Predict the result before you press **Shift + Enter**. All snippets read the original data without changing it.
 

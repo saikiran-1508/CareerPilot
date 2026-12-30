@@ -1,6 +1,6 @@
 # Dataset source and integrity
 
-[Walkthrough](README.md) · [Notebook](01_explore_cover_letters.ipynb)
+[Walkthrough](NOTES.md) · [Notebook](01_explore_cover_letters.ipynb)
 
 ## What we selected
 

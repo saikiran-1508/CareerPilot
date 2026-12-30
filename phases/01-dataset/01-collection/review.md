@@ -1,6 +1,6 @@
 # Reference letter review
 
-[Back to the walkthrough](README.md)
+[Back to the walkthrough](NOTES.md)
 
 ## How to audit a letter
 

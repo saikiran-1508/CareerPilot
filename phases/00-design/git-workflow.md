@@ -1,6 +1,6 @@
 # How we save each lesson in Git
 
-[Project design](README.md) · [Project home](../../README.md)
+[Project design](NOTES.md) · [Project home](../../README.md)
 
 Git saves local snapshots called commits. GitHub stores a remote copy only after a push. The current workflow keeps commits local until the owner requests a push.
 
