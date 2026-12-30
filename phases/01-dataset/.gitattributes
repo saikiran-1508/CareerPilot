@@ -1,0 +1,4 @@
+# Preserve the byte-level comparison in the Phase 1.3 lesson on every platform.
+02-pilot/pilot.jsonl text eol=lf
+03-cleaning/pilot.cleaned.jsonl text eol=lf
+03-cleaning/cleaning_report.json text eol=lf
