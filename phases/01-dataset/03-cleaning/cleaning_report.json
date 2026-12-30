@@ -1,0 +1,33 @@
+{
+  "before": {
+    "records": 30,
+    "candidates": 10,
+    "jobs": 30,
+    "match_counts": {
+      "partial": 10,
+      "strong": 10,
+      "weak": 10
+    },
+    "null_evidence_gaps": 10,
+    "pending_review": 30,
+    "unassigned": 30
+  },
+  "after": {
+    "records": 30,
+    "candidates": 10,
+    "jobs": 30,
+    "match_counts": {
+      "partial": 10,
+      "strong": 10,
+      "weak": 10
+    },
+    "null_evidence_gaps": 10,
+    "pending_review": 30,
+    "unassigned": 30
+  },
+  "formatting_changes": [],
+  "removed_duplicate_rows": [],
+  "shared_bodies_to_review": [],
+  "source_sha256": "ed2e489aebfd5f9f5497574ca3419871b70bc2744927abc74b713749856bfb74",
+  "cleaned_sha256": "ed2e489aebfd5f9f5497574ca3419871b70bc2744927abc74b713749856bfb74"
+}
