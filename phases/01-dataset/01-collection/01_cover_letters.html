@@ -1,0 +1,220 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CareerPilot AI | Exploring the cover-letter dataset</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#162f35;background:#f7f8f4;font:17px/1.6 'Segoe UI',Arial,sans-serif}
+main{max-width:900px;padding:clamp(18px,5vw,48px);margin:auto}
+header{border-top:5px solid #147265;padding:22px 0 8px}
+.eyebrow,figcaption,footer{font-weight:650;font-size:13px;letter-spacing:1.3px;text-transform:uppercase;color:#14685e}
+h1{font-size:clamp(32px,5vw,49px);font-weight:650;line-height:1.1;max-width:730px;letter-spacing:-.04em;margin:17px 0 22px}
+h2{margin:2.2em 0 .5em;font-size:clamp(22px,3vw,26px);line-height:1.22;letter-spacing:-.02em;border-top:1px solid #cddad4;padding:1.25em 0 0}
+a{color:#066a62;text-underline-offset:3px;overflow-wrap:anywhere}p{margin:12px 0}
+.callout{background:#dfefe6;border-left:4px solid #187262;padding:17px 22px;border-radius:0 8px 8px 0}
+summary{font-size:14px;cursor:pointer;font-weight:600;color:#166c60;padding:10px 0}
+summary:hover{color:#102f31}
+details{margin-top:16px}
+pre{margin:0 0 22px;overflow:auto;padding:19px 21px;font:14px/1.6 Consolas,monospace;border-radius:8px}
+.source{background:#112c32;color:#eefdf6}.out{background:#fff;border:1px solid #d6e2dd}
+figure{padding:20px;margin:0 0 14px;border:1px solid #d6e2dd;background:white;border-radius:8px}
+figcaption{margin-bottom:12px;font-size:11px}
+.line{display:grid;gap:10px;grid-template-columns:minmax(108px,200px) 1fr 50px;font-size:14px;line-height:1.24;align-items:center;margin:13px 0}
+.line b{text-align:right;font-variant-numeric:tabular-nums}
+.track{height:12px;background:#eef2ee}.fill{background:#167c6d;height:100%}
+footer{margin-top:45px;border-top:1px solid #cedbd5;padding:18px 0;font-size:11px}
+@media(max-width:550px){.line{grid-template-columns:111px 1fr 46px;font-size:13px}pre{font-size:12px;padding:13px}figure{padding:14px}}
+@media print{details{display:none}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:10px}figure,pre{break-inside:avoid}h2{break-after:avoid}}
+</style></head><body><main><header>
+<div class="eyebrow">CareerPilot AI &nbsp; / &nbsp; Phase 1.1 &nbsp; / &nbsp; Dataset exploration</div>
+<h1>Can we use these letters to teach an email generator?</h1>
+<div class="callout"><strong>Use this dataset for exploration.</strong> We found unsupported claims and repeated answers across splits. For training, we need reviewed examples that pair a résumé and job posting with a short email.</div>
+</header>
+<p>Read the results below or expand a Python cell to see how it works. To edit and rerun the analysis, open the <a href="01_explore_cover_letters.ipynb">companion notebook</a> in Jupyter or VS Code.</p>
+<p>We want a short application with a subject line and claims we can trace to a candidate's résumé. We will inspect <strong><a href="https://huggingface.co/datasets/ShashiVish/cover-letter-dataset">ShashiVish/cover-letter-dataset</a></strong> to see how close its inputs and outputs come to that goal.</p>
+<h2>1  ·  Load the public snapshot</h2>
+<p>Parquet stores a table by column. Each row is one application example. We keep the original split and zero-based row position so every observation can be checked.</p>
+
+<details><summary>View Python &nbsp; / &nbsp; cell 1</summary><pre class="source"><code>from pathlib import Path
+from hashlib import sha256
+from urllib.request import urlopen
+import pandas as pd
+
+here = Path.cwd().resolve()
+root = next((p for p in (here, *here.parents)
+             if (p / &quot;phases&quot; / &quot;01-dataset&quot; / &quot;01-collection&quot;).is_dir()), None)
+if root is None:
+    raise FileNotFoundError(&quot;Open Jupyter inside the CareerPilot project and try again.&quot;)
+raw = root / &quot;data&quot; / &quot;raw&quot; / &quot;cover-letter-dataset&quot;
+raw.mkdir(parents=True, exist_ok=True)
+
+revision = &quot;25dd9bc5278725231b6cdd204200794c5ecf66ba&quot;
+base = f&quot;https://huggingface.co/datasets/ShashiVish/cover-letter-dataset/resolve/{revision}/data/&quot;
+files = {
+    &quot;train&quot;: (&quot;train-00000-of-00001-b1700331af6d3576.parquet&quot;,
+              &quot;1503920e3a1a3300ec8d3591ef5574c9ebdcedf2dc178338845fb6a5770c38a3&quot;),
+    &quot;test&quot;: (&quot;test-00000-of-00001-460abe60f17dbc1c.parquet&quot;,
+             &quot;72ca3412962a12e8af602888fbd96c4a7ef03ea777e57193f51442dcc90a76e5&quot;),
+}
+
+def load_split(split):
+    filename, expected = files[split]
+    path = raw / f&quot;{split}.parquet&quot;
+    if path.exists():
+        data = path.read_bytes()
+    else:
+        with urlopen(base + filename, timeout=45) as response:
+            data = response.read()
+    if sha256(data).hexdigest() != expected:
+        raise ValueError(f&quot;Unexpected contents in {split}. Check the source revision.&quot;)
+    if not path.exists():
+        path.write_bytes(data)
+    return pd.read_parquet(path, engine=&quot;pyarrow&quot;).reset_index(drop=True)
+
+train, test = load_split(&quot;train&quot;), load_split(&quot;test&quot;)
+df = pd.concat({&quot;train&quot;: train, &quot;test&quot;: test}, names=[&quot;split&quot;, &quot;row&quot;])
+print(f&quot;Train {len(train):,}   |   Test {len(test):,}   |   Total {len(df):,}   |   Columns {df.shape[1]}&quot;)</code></pre></details>
+<pre class="out">Train 813   |   Test 349   |   Total 1,162   |   Columns 9</pre>
+<h2>2  ·  Read one row like a model developer</h2>
+<p>Three fields describe the job. Five describe the candidate. The final field, <strong>Cover Letter</strong>, is the target text the model would learn to produce. A training target is an example, so we need to check it for quality.</p>
+<p>Change the row number below to inspect another training example. Set <code>show_letter=True</code> to see the whole reference locally. The default view keeps a short excerpt.</p>
+
+<details><summary>View Python &nbsp; / &nbsp; cell 2</summary><pre class="source"><code>job = [&quot;Job Title&quot;, &quot;Hiring Company&quot;, &quot;Preferred Qualifications&quot;]
+candidate = [&quot;Applicant Name&quot;, &quot;Past Working Experience&quot;, &quot;Current Working Experience&quot;,
+             &quot;Skillsets&quot;, &quot;Qualifications&quot;]
+target = &quot;Cover Letter&quot;
+assert set(job + candidate + [target]) == set(df.columns)
+
+def inspect_row(row, show_letter=False):
+    record = train.loc[row]
+    for label, columns in [(&quot;JOB&quot;, job), (&quot;CANDIDATE&quot;, candidate)]:
+        print(label)
+        for field in columns:
+            print(f&quot;  {field:28} {record[field]}&quot;)
+    letter = record[target]
+    print(&quot;REFERENCE LETTER&quot;)
+    print(letter if show_letter else &quot; &quot;.join(letter.split()[:14]) + &quot; …&quot;)
+
+inspect_row(8)</code></pre></details>
+<pre class="out">JOB
+  Job Title                    AI Engineer
+  Hiring Company               IBM
+  Preferred Qualifications     PhD in AI
+CANDIDATE
+  Applicant Name               Emily Davis
+  Past Working Experience      Data Scientist at Facebook for 5 years
+  Current Working Experience   AI Engineer at Google for 3 years
+  Skillsets                    Python, R, AI, Machine Learning
+  Qualifications               PhD in AI
+REFERENCE LETTER
+I am excited to apply for the AI Engineer position at IBM. My past …</pre>
+<p><strong>What can we actually learn from row 8?</strong> The applicant's AI qualification lines up with the role at IBM. We could use that fact in an opening sentence. We have a summary of the applicant and the employer's preferred qualification. We still lack a full résumé, a detailed job posting and an email subject field.</p>
+<h2>3  ·  Check completeness and role coverage</h2>
+<p>Empty strings count as missing. For role counts only, ignore outer spaces and capitalization. Keep seniority labels separate. Compare the raw count of distinct title strings with the normalized count.</p>
+
+<details><summary>View Python &nbsp; / &nbsp; cell 3</summary><pre class="source"><code>missing = df.fillna(&quot;&quot;).apply(lambda col: col.str.strip().eq(&quot;&quot;))
+print(pd.DataFrame({&quot;missing&quot;: missing.sum(), &quot;distinct non-null&quot;: df.nunique()}).to_string())
+print(f&quot;\nRows with any missing field     {missing.any(axis=1).sum()}&quot;)
+print(f&quot;Excess fully identical rows    {df.duplicated().sum()}&quot;)
+
+roles = df[&quot;Job Title&quot;].str.strip().str.casefold()
+print(f&quot;\nDistinct titles after normalization    {roles.nunique()}&quot;)
+print(&quot;\nMost common titles&quot;)
+for role, n in roles.value_counts().head(8).items():
+    print(f&quot;{role:32} {n:4}   {n / len(df):6.1%}&quot;)
+entry = roles.str.contains(r&quot;\b(?:entry[ -]level|junior|fresher|intern|internship)\b&quot;)
+print(f&quot;\nRows with an explicit early-career title marker    {entry.sum()}&quot;)</code></pre></details>
+<figure><figcaption>Five most frequent roles &nbsp; / &nbsp; share of all rows</figcaption>
+<div class="line"><span>Data Scientist</span><div class="track"><div class="fill" style="width:44.3201%"></div></div><b>44.3%</b></div>
+<div class="line"><span>Senior Java Developer</span><div class="track"><div class="fill" style="width:6.1962%"></div></div><b>6.2%</b></div>
+<div class="line"><span>Senior Support Engineer</span><div class="track"><div class="fill" style="width:5.9380%"></div></div><b>5.9%</b></div>
+<div class="line"><span>Machine Learning Engineer</span><div class="track"><div class="fill" style="width:5.6799%"></div></div><b>5.7%</b></div>
+<div class="line"><span>AI Engineer</span><div class="track"><div class="fill" style="width:5.5077%"></div></div><b>5.5%</b></div>
+</figure>
+<pre class="out">                            missing  distinct non-null
+Job Title                         0                 67
+Preferred Qualifications          3                720
+Hiring Company                    0                198
+Applicant Name                    0                357
+Past Working Experience           0                439
+Current Working Experience        0                480
+Skillsets                        11                632
+Qualifications                   11                271
+Cover Letter                      0               1054
+
+Rows with any missing field     24
+Excess fully identical rows    3
+
+Distinct titles after normalization    61
+
+Most common titles
+data scientist                    515    44.3%
+senior java developer              72     6.2%
+senior support engineer            69     5.9%
+machine learning engineer          66     5.7%
+ai engineer                        64     5.5%
+senior database administrator      50     4.3%
+network engineer                   49     4.2%
+system administrator               48     4.1%
+
+Rows with an explicit early-career title marker    3</pre>
+<p>The early-career count is a keyword check. An employer may accept new graduates without mentioning seniority in the title. We should include explicit fresher and internship cases in our own benchmark.</p>
+<h2>4  ·  Would these work as short application emails?</h2>
+<p>Try a different word limit. Words here are whitespace-separated pieces of text. The model's tokenizer would count tokens differently.</p>
+
+<details><summary>View Python &nbsp; / &nbsp; cell 4</summary><pre class="source"><code>limit = 150
+letters = df[target]
+words = letters.str.split().str.len()
+has_subject = letters.str.contains(r&quot;(?im)^\s*subject\s*:&quot;)
+print(f&quot;Distinct letter texts                  {letters.nunique():,}&quot;)
+print(f&quot;Median length in words                 {words.median()}&quot;)
+print(f&quot;Word count range                       {words.min()} to {words.max()}&quot;)
+print(f&quot;Longer than {limit} words                  {words.gt(limit).sum()} ({words.gt(limit).mean():.1%})&quot;)
+print(f&quot;Lines beginning with &#x27;Subject:&#x27; found in {has_subject.sum()} letters&quot;)</code></pre></details>
+<pre class="out">Distinct letter texts                  1,054
+Median length in words                 108.5
+Word count range                       27 to 270
+Longer than 150 words                  512 (44.1%)
+Lines beginning with &#x27;Subject:&#x27; found in 0 letters</pre>
+<h2>5  ·  Can we trust the examples?</h2>
+<p>Look for a measurable claim in row 162 and a company name in row 140. Check whether the supplied input fields support each one. These are spot checks. They cannot establish the rate of errors in the whole dataset.</p>
+
+<details><summary>View Python &nbsp; / &nbsp; cell 5</summary><pre class="source"><code>def check_claim(row, phrase):
+    record = train.loc[row]
+    print(f&quot;Train row {row}  |  {record[&#x27;Job Title&#x27;].strip()}  |  {record[&#x27;Hiring Company&#x27;]}&quot;)
+    inputs = record[job + candidate].fillna(&quot;&quot;)
+    matches = [col for col, text in inputs.items() if phrase.casefold() in text.casefold()]
+    print(f&quot;  {phrase!r} appears in the letter    {phrase.casefold() in record[target].casefold()}&quot;)
+    print(f&quot;  Matching input fields         {matches or &#x27;none&#x27;}&quot;)
+
+check_claim(162, &quot;20%&quot;)
+check_claim(140, &quot;Swiss Re&quot;)
+# To read the source text, uncomment either line and run this cell again.
+# inspect_row(162, show_letter=True)
+# inspect_row(140, show_letter=True)</code></pre></details>
+<pre class="out">Train row 162  |  Senior Data Scientist  |  Google
+  &#x27;20%&#x27; appears in the letter    True
+  Matching input fields         none
+Train row 140  |  Entry Level Data Scientist  |  XYZ Analytics
+  &#x27;Swiss Re&#x27; appears in the letter    True
+  Matching input fields         none</pre>
+<p><strong>Row 162</strong> credits a recommendation system with a 20% increase in sales. The supplied work history lists employers, roles and durations. It gives no evidence for this business result. A CareerPilot draft should omit it unless the applicant confirms it.</p>
+<p><strong>Row 140</strong> targets XYZ Analytics and later refers to supporting Swiss Re. A reviewer should catch the company mismatch even though the intended employer also appears in the letter. An automated check that only looks for the right company would pass this row.</p>
+<h2>6  ·  Does the provided test set give us unseen examples?</h2>
+<p>Compare exact text across splits. A repeated letter can have different inputs, so also compare all nine columns. Count each affected test row once even if it matches multiple training records.</p>
+
+<details><summary>View Python &nbsp; / &nbsp; cell 6</summary><pre class="source"><code>seen = test[target].isin(train[target])
+identical = test.merge(train.drop_duplicates(), on=list(df.columns), how=&quot;inner&quot;)
+print(f&quot;Test rows with a letter seen in training    {seen.sum()} / {len(test)} ({seen.mean():.1%})&quot;)
+print(f&quot;Distinct shared letter texts              {test.loc[seen, target].nunique()}&quot;)
+print(f&quot;Test rows matching all nine fields        {len(identical)}&quot;)
+print(f&quot;Additional rows beyond one per letter     {letters.duplicated().sum()}&quot;)</code></pre></details>
+<pre class="out">Test rows with a letter seen in training    54 / 349 (15.5%)
+Distinct shared letter texts              45
+Test rows matching all nine fields        1
+Additional rows beyond one per letter     108</pre>
+<h2>Decision  ·  Keep this snapshot for exploration</h2>
+<p>These examples illustrate how candidate attributes relate to a writing task. The reference text can also teach bad habits, and the supplied test set shares answers with training. The <a href="https://huggingface.co/datasets/ShashiVish/cover-letter-dataset/blob/25dd9bc5278725231b6cdd204200794c5ecf66ba/README.md">dataset card</a> leaves the reuse license and the origin of the letters unspecified. Keep the raw data local and clarify reuse terms before training or redistribution.</p>
+<p><strong>Next data to collect</strong><br />
+For the first pilot, pair one fictional candidate with three openings with different requirements. Write a subject and concise body for each. Mark the facts each draft can use and claims it must avoid. Keep reviewed test candidates, postings and reference emails separate from the examples used to tune the model or its prompts.</p>
+
+<footer>CareerPilot AI &nbsp; / &nbsp; Source snapshot 25dd9bc &nbsp; / &nbsp; 1,162 records</footer></main></body></html>
