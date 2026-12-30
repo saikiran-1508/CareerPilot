@@ -1,0 +1,119 @@
+{
+  "version": "careerpilot-candidate-split-v1",
+  "allocation_method": "explicit_candidate_assignments",
+  "source": "../06-review/pilot.reviewed.jsonl",
+  "source_sha256": "17d2811c78f0ade119db6cb3795332845a5c00ca8524dc6fe66bda3dde0b4913",
+  "source_review_report_sha256": "7efadc71aff914a8b94caa1c5ef486f9c79f5bfcbbc2b21cc1ce293df540d992",
+  "plan_sha256": "1e97ced2328672be50b877d1d2ffc35c6dcafdc70293501f36b9b87edd5424be",
+  "schema_sha256": "175fc8292596e57598c7ea7854c97bd380fb4fe3972e42560aee4bb5afba9a20",
+  "system_prompt_sha256": "422d73f739d72ce50c489d2ec1bc5ae2f094c39b862bf8ddb4064d0ebf7c6f30",
+  "human_approval": "pending",
+  "splits": {
+    "train": {
+      "candidates": [
+        "C01",
+        "C02",
+        "C05",
+        "C06",
+        "C08",
+        "C10"
+      ],
+      "candidate_count": 6,
+      "examples": 18,
+      "candidate_categories": {
+        "career_switcher": 1,
+        "experienced": 1,
+        "fresher": 2,
+        "junior": 2
+      },
+      "match_counts": {
+        "partial": 6,
+        "strong": 6,
+        "weak": 6
+      },
+      "review_counts": {
+        "draft_pending_human_review": 18
+      }
+    },
+    "validation": {
+      "candidates": [
+        "C03",
+        "C09"
+      ],
+      "candidate_count": 2,
+      "examples": 6,
+      "candidate_categories": {
+        "experienced": 1,
+        "fresher": 1
+      },
+      "match_counts": {
+        "partial": 2,
+        "strong": 2,
+        "weak": 2
+      },
+      "review_counts": {
+        "draft_pending_human_review": 6
+      }
+    },
+    "test": {
+      "candidates": [
+        "C04",
+        "C07"
+      ],
+      "candidate_count": 2,
+      "examples": 6,
+      "candidate_categories": {
+        "fresher": 1,
+        "junior": 1
+      },
+      "match_counts": {
+        "partial": 2,
+        "strong": 2,
+        "weak": 2
+      },
+      "review_counts": {
+        "draft_pending_human_review": 6
+      }
+    }
+  },
+  "overlap_checks": {
+    "normalized_exact_overlap": {
+      "sample_id": 0,
+      "candidate_id": 0,
+      "job_id": 0,
+      "resume_text": 0,
+      "job_description": 0,
+      "email_body": 0
+    },
+    "near_duplicate_method": "SequenceMatcher on casefolded, whitespace-normalized text; autojunk=False",
+    "near_duplicate_threshold": 0.85,
+    "near_duplicate_scan": {
+      "job_description": {
+        "comparisons": 252,
+        "max_similarity": 0.591304,
+        "closest_samples": [
+          "C01-J02",
+          "C07-J19"
+        ],
+        "pairs_at_or_above_threshold": 0
+      },
+      "email_body": {
+        "comparisons": 252,
+        "max_similarity": 0.620061,
+        "closest_samples": [
+          "C06-J18",
+          "C09-J27"
+        ],
+        "pairs_at_or_above_threshold": 0
+      }
+    }
+  },
+  "output_sha256": {
+    "data/train.jsonl": "99de98ce2b2b727d3785118158eb63eafda5321bc0a216eb59dcabf03c5f7c03",
+    "instructions/train.jsonl": "730d2f87bb189e3e1a175cb2ab6f4e33f411c759bba399372ca9db0a1ad57ceb",
+    "data/validation.jsonl": "e15166bf7f662d3345a127be786c914c2dd1cd9c5a7e4c8eaf6242dda93886ba",
+    "instructions/validation.jsonl": "cf3c77be721c3d5d129e0837720f68ef21701324c3cf52c027b9b4e4c08ead3b",
+    "data/test.jsonl": "a020db5e3f6f4f1518912aee7268f31b3eedfe78324643a6be13783633b4f716",
+    "instructions/test.jsonl": "b0d3ea08606bd0f00fef0a2b48adba765b62ef86041cd70929208dd6333d0f51"
+  }
+}
