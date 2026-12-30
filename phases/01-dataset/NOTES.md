@@ -26,7 +26,7 @@ All 30 cleaned records passed the v1 schema and consistency checks. Each applica
 
 ## 1.5 · Prepare instructions
 
-Keep a master record. Derive the model-specific chat format later. The system message sets writing rules, the user provides the inputs and the assistant response contains the reviewed subject and body. Keep reference answers and review labels out of the user's prompt. Otherwise we would give away the answer while testing.
+We exported all 30 validated records as system, user and assistant messages. The assistant response contains the source subject and body as JSON. Each example retains identifiers, pending review status and its unassigned split alongside the messages. The lesson explains the format, reproducible build and future tokenization and label masking. [Phase 1.5 notes](05-instructions/NOTES.md) · [Instruction dataset](05-instructions/instructions.jsonl)
 
 ## 1.6 · Review and approve
 
