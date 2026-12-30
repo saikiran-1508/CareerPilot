@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CareerPilot cleaned pilot record v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "sample_id",
+    "candidate_id",
+    "job_id",
+    "candidate_category",
+    "match_strength",
+    "resume_text",
+    "job_description",
+    "company_name",
+    "job_role",
+    "email_type",
+    "tone",
+    "email_subject",
+    "email_body",
+    "supported_facts",
+    "evidence_gap",
+    "data_source",
+    "review_status",
+    "split"
+  ],
+  "properties": {
+    "sample_id": {
+      "description": "Identifier of this candidate and vacancy pair.",
+      "type": "string",
+      "pattern": "^C[0-9]{2}-J[0-9]{2}$",
+      "minLength": 7,
+      "maxLength": 7
+    },
+    "candidate_id": {
+      "description": "Candidate identifier shared across the person's applications.",
+      "type": "string",
+      "pattern": "^C[0-9]{2}$",
+      "minLength": 3,
+      "maxLength": 3
+    },
+    "job_id": {
+      "description": "Identifier of the fictional vacancy.",
+      "type": "string",
+      "pattern": "^J[0-9]{2}$",
+      "minLength": 3,
+      "maxLength": 3
+    },
+    "candidate_category": {
+      "description": "Career stage used to inspect coverage.",
+      "type": "string",
+      "enum": [
+        "fresher",
+        "junior",
+        "experienced",
+        "career_switcher"
+      ]
+    },
+    "match_strength": {
+      "description": "Author's assessment of the evidence for this vacancy.",
+      "type": "string",
+      "enum": [
+        "strong",
+        "partial",
+        "weak"
+      ]
+    },
+    "resume_text": {
+      "description": "Full candidate profile, with separate lines for background and facts.",
+      "$ref": "#/$defs/text"
+    },
+    "job_description": {
+      "description": "Posting supplied to the writer, including the role and requirements.",
+      "$ref": "#/$defs/text"
+    },
+    "company_name": {
+      "description": "Target employer named in the posting.",
+      "$ref": "#/$defs/text"
+    },
+    "job_role": {
+      "description": "Title of the target vacancy.",
+      "$ref": "#/$defs/text"
+    },
+    "email_type": {
+      "description": "Purpose of the requested email.",
+      "type": "string",
+      "const": "direct_application"
+    },
+    "tone": {
+      "description": "Requested writing style.",
+      "type": "string",
+      "const": "professional"
+    },
+    "email_subject": {
+      "description": "Reference subject on a single line.",
+      "$ref": "#/$defs/text",
+      "not": {
+        "pattern": "[\\r\\n]"
+      }
+    },
+    "email_body": {
+      "description": "Draft reference body, including greeting and closing.",
+      "$ref": "#/$defs/text"
+    },
+    "supported_facts": {
+      "description": "Distinct résumé sentences selected as evidence for this draft.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "evidence_gap": {
+      "description": "Material requirement with insufficient résumé evidence, or null for a strong match.",
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/text"
+        }
+      ]
+    },
+    "data_source": {
+      "description": "Origin of this fictional record.",
+      "type": "string",
+      "const": "CareerPilot fictional pilot v1"
+    },
+    "review_status": {
+      "description": "Editorial status of this pre-review pilot.",
+      "type": "string",
+      "const": "draft_pending_human_review"
+    },
+    "split": {
+      "description": "Partition assignment at the cleaned pilot stage.",
+      "type": "string",
+      "const": "unassigned"
+    }
+  },
+  "if": {
+    "properties": {
+      "match_strength": {
+        "const": "strong"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "evidence_gap": {
+        "type": "null"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "evidence_gap": {
+        "$ref": "#/$defs/text"
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    }
+  }
+}
