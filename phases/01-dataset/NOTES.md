@@ -2,7 +2,7 @@
 
 [Project home](../../README.md) · [Start the hands-on lesson](01-collection/NOTES.md) · [Next phase](../02-llm-fundamentals/NOTES.md)
 
-**Current progress** We explored a public cover-letter dataset, created and formatted 30 fictional applications, and completed an AI editorial review. Human approval remains pending.
+**Current progress** Phases 1.1 through 1.7 have reproducible pilot artifacts. The reviewed data is partitioned by candidate into 18 training, 6 validation and 6 test examples. Human approval remains pending.
 
 ## 1.1 · Collect and inspect a source
 
@@ -34,6 +34,6 @@ The AI review retains 18 original emails and revises 12 to narrow unverified det
 
 ## 1.7 · Reserve unseen cases
 
-Assign candidates to groups before splitting examples. Keep shared or nearly identical postings and answers together too. If groups overlap, redesign the examples or keep the connected group in one split. A small pilot can help debug the workflow, but a few test cases give uncertain estimates of performance.
+We assigned six candidates to training, two to validation and two to test. Each person's three applications stay together. Master records and instruction exports use the same membership. Checks found zero normalized exact overlaps and zero near-duplicate postings or bodies above the selected threshold. [Phase 1.7 notes](07-splits/NOTES.md) · [Assignment plan](07-splits/split_plan.json) · [Split report](07-splits/split_report.json)
 
-**Completion check for the future phase** Verify that every approved example has a source, reviewed subject and body, and a split assignment. Confirm that no reserved answer, candidate or near-duplicate job appears in training or prompt examples.
+**Pilot checkpoint** Every example has source identifiers, an AI-reviewed subject and body, and a partition assignment. The review ledger preserves the proposed edits and their reasons. Human approval and a larger independent evaluation collection remain future work.
