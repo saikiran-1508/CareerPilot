@@ -2,7 +2,7 @@
 
 [Project home](../../README.md) · [Start the hands-on lesson](01-collection/NOTES.md) · [Next phase](../02-llm-fundamentals/NOTES.md)
 
-**Current progress** We explored a public cover-letter dataset and created 30 original fictional application examples for CareerPilot. The references await human review.
+**Current progress** We explored a public cover-letter dataset, created and formatted 30 fictional applications, and completed an AI editorial review. Human approval remains pending.
 
 ## 1.1 · Collect and inspect a source
 
@@ -30,7 +30,7 @@ We exported all 30 validated records as system, user and assistant messages. The
 
 ## 1.6 · Review and approve
 
-Read the source before the draft. Trace factual claims back to the résumé, verify the intended employer throughout the email, and check the requested tone and length. Record the reason for any correction. Keep unresolved examples out of the training pool.
+The AI review retains 18 original emails and revises 12 to narrow unverified details or imprecise wording. Each of the 30 cases has a source-specific review entry. The reviewed master and instruction copies preserve pending human approval and unassigned splits. [Phase 1.6 notes](06-review/NOTES.md) · [Review ledger](06-review/review_ledger.json) · [Reviewed dataset](06-review/pilot.reviewed.jsonl)
 
 ## 1.7 · Reserve unseen cases
 

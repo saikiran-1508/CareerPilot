@@ -6,6 +6,8 @@ An AI engineering learning project about writing short, truthful job application
 
 ## What we found so far
 
+Phase 1.6 records an AI quality and factual review of all 30 applications, with 12 revisions and 18 retained originals. The reviewed emails and instruction answers remain pending human approval. [Phase 1.6 learning notes](phases/01-dataset/06-review/NOTES.md)
+
 Phase 1.5 exports the 30 applications into instruction conversations with source identifiers and a reproducible manifest. Each conversation pairs the résumé and vacancy with the draft reference email. [Phase 1.5 learning notes](phases/01-dataset/05-instructions/NOTES.md)
 
 Phase 1.4 defines and validates the 18 fields in a cleaned pilot application. Use the field guide to inspect a real record and try the validator on a deliberately incomplete match annotation. [Phase 1.4 learning notes](phases/01-dataset/04-schema/NOTES.md)
@@ -20,7 +22,7 @@ We will use this snapshot for exploration. Training and testing require reviewed
 
 ## Learning path
 
-Each numbered folder contains a guide, an exercise and a way to check your understanding. Phases 1.1 through 1.5 include reproducible results.
+Each numbered folder contains a guide, an exercise and a way to check your understanding. Phases 1.1 through 1.6 include reproducible results.
 
 | Guide | What you will learn | Progress |
 | --- | --- | --- |
