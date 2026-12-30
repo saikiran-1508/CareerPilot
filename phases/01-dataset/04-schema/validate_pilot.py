@@ -26,6 +26,9 @@ def validate_file(path):
     validator = Draft202012Validator(schema)
     errors = []
     lines = 0
+    first_sample_line = {}
+    candidate_profiles = {}
+    vacancies = {}
     with path.open("rb") as source:
         for lines, raw_line in enumerate(source, start=1):
             try:
@@ -33,8 +36,38 @@ def validate_file(path):
             except ValueError as exc:
                 errors.append(f"line {lines}: invalid JSONL: {exc}")
                 continue
-            for error in validator.iter_errors(row):
+            field_errors = list(validator.iter_errors(row))
+            for error in field_errors:
                 errors.append(f"line {lines} {error.json_path}: {error.message}")
+            if field_errors:
+                continue
+
+            sample = row["sample_id"]
+            candidate = row["candidate_id"]
+            job = row["job_id"]
+            if sample != f"{candidate}-{job}":
+                errors.append(f"line {lines} $.sample_id: expected {candidate}-{job}")
+            first = first_sample_line.setdefault(sample, lines)
+            if first != lines:
+                errors.append(f"line {lines} $.sample_id: {sample} already appears on line {first}")
+
+            profile = (row["resume_text"], row["candidate_category"])
+            if candidate_profiles.setdefault(candidate, profile) != profile:
+                errors.append(f"line {lines} $.candidate_id: inconsistent profile for {candidate}")
+            vacancy = (row["job_description"], row["job_role"], row["company_name"])
+            if vacancies.setdefault(job, vacancy) != vacancy:
+                errors.append(f"line {lines} $.job_id: inconsistent posting for {job}")
+            resume_lines = row["resume_text"].splitlines()
+            body = row["email_body"]
+            for index, fact in enumerate(row["supported_facts"]):
+                if fact not in resume_lines or fact not in body:
+                    errors.append(f"line {lines} $.supported_facts[{index}]: evidence must appear "
+                                  "as a résumé line and in the email body")
+            if len(body.split()) > 150:
+                errors.append(f"line {lines} $.email_body: exceeds the pilot limit of 150 words")
+            for key in ("company_name", "job_role"):
+                if row[key] not in row["job_description"] or row[key] not in body:
+                    errors.append(f"line {lines} $.{key}: expected the name in the posting and body")
     if lines == 0:
         errors.append("empty dataset")
     return lines, errors
