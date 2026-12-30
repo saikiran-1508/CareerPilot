@@ -1,0 +1,738 @@
+[
+  {
+    "sample_id": "C01-J01",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "cb026b9117bb707d529899714715fceb059545f29ddbcb25aa9b45821291b11a",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "For my library capstone I built a Python and SQLite API for book loans.",
+      "I wrote pytest cases for overdue returns and documented the endpoints."
+    ],
+    "opening_and_closing_review": "The opening accurately connects the library capstone with a library API vacancy. The loan-renewal endpoint is proposed future discussion rather than a claim of having built that feature.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C01-J02",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "41c10f30c2ba0c4b93b842c1c65978dfe2913e0e9b269682ae5a471df854984b",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "For my library capstone I built a Python and SQLite API for book loans."
+    ],
+    "opening_and_closing_review": "SQLite loan records support the transferable SQL experience. The posting mentions monthly reports for branch managers. The draft asks to learn their reporting use without claiming prior monthly-report work.",
+    "evidence_gap": "monthly reporting",
+    "relevance": "transferable",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C01-J03",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "3ec248d51b224544866ef46d00623274c74e8b44f86b13b4fd0bd669d8d055cf",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I wrote pytest cases for overdue returns and documented the endpoints."
+    ],
+    "opening_and_closing_review": "The draft describes project-level testing and documentation without claiming AWS operations or on-call leadership. The lead role remains a weak fit and needs a suitability decision by the applicant.",
+    "evidence_gap": "production AWS operations and on-call leadership",
+    "relevance": "limited",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C02-J04",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "3e142989ace26e0f815e88bd59a3f6d1718573eff471bec7ff21cb56a5f07a9b",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I redesigned a fictional cinema's booking flow in Figma for my final project.",
+      "I watched five classmates try the prototype and revised the seat-selection screen."
+    ],
+    "opening_and_closing_review": "Figma, the fictional cinema and five classmates all appear in the résumé. The closing promises before-and-after seat maps whose existence the résumé does not establish.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [
+      {
+        "kind": "unverified_artifact",
+        "field": "email_body",
+        "before": "I'd be happy to show you the before-and-after seat maps and explain what changed after the sessions.",
+        "after": "I'd be happy to discuss the seat-selection changes I made after watching classmates use the prototype.",
+        "reason": "Figma, the fictional cinema and five classmates all appear in the résumé. The closing promises before-and-after seat maps whose existence the résumé does not establish."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C02-J05",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "cc7f9010b8b5501e0e9a820a0366473290d499d0962f59ae73750a63f32ec9c1",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I watched five classmates try the prototype and revised the seat-selection screen."
+    ],
+    "opening_and_closing_review": "Observing classmates and revising a prototype supports usability observation. The closing introduces preparation of sessions as an established activity without explicit source evidence.",
+    "evidence_gap": "field interviewing",
+    "relevance": "transferable",
+    "findings": [
+      {
+        "kind": "unverified_process",
+        "field": "email_body",
+        "before": "I'd like to discuss how I prepared the prototype sessions and how your researchers approach interviews with venue staff.",
+        "after": "I'd like to discuss what I observed when classmates tried the prototype and learn how your team conducts field interviews.",
+        "reason": "Observing classmates and revising a prototype supports usability observation. The closing introduces preparation of sessions as an established activity without explicit source evidence."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C02-J06",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "4a2f7da163924f0163c2189a9236251792ae9912a0e2ded73145817345faf9e9",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I redesigned a fictional cinema's booking flow in Figma for my final project."
+    ],
+    "opening_and_closing_review": "The draft describes interface design and makes a request about transferability. It claims no shader or GPU experience. The advertised engineering requirements remain unsupported.",
+    "evidence_gap": "GPU programming and shader development",
+    "relevance": "limited",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C03-J07",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "0002ea365408b06870f909485be380f971be619a88ccb609ad6dbb24064e5761",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I cleaned a public rainfall table with pandas and charted monthly totals.",
+      "I used SQL joins to reconcile station identifiers for a class report."
+    ],
+    "opening_and_closing_review": "The rainfall table, monthly totals and station joins support the bulletin connection. The class report supports the educational context. No environmental forecasting skill is asserted.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C03-J08",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "b9c13c66c4808a1a2e8a64f3acdd45c9d14d8f1d712fcd90a70f52cabbede32d",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I cleaned a public rainfall table with pandas and charted monthly totals."
+    ],
+    "opening_and_closing_review": "The rainfall charts support discussion of trends. The closing offers the candidate's charts and asks about reporting periods. The draft claims no Power BI experience.",
+    "evidence_gap": "Power BI",
+    "relevance": "transferable",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C03-J09",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "9c483307fd91d47aff369349e6814856f73b4c3656b18fc21c777c76a6ec3b42",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I cleaned a public rainfall table with pandas and charted monthly totals."
+    ],
+    "opening_and_closing_review": "Preparing rainfall observations is a modest description of the supplied cleaning project. The letter asks whether it could contribute to forecasting without claiming modeling experience.",
+    "evidence_gap": "time-series forecasting and Bayesian modeling",
+    "relevance": "limited",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C04-J10",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "3523593fccf6830e86bb7a8b7aae5e5447d53080b82c8abc8af85a215d909b23",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I assembled an Arduino temperature logger and wrote its sensor loop in C++.",
+      "I compared the readings against a reference thermometer and recorded the differences."
+    ],
+    "opening_and_closing_review": "Arduino, C++, thermometer comparisons and recording differences are explicitly supported. The closing asks to discuss those recorded differences. Personal enjoyment is proposed applicant voice for human confirmation.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C04-J11",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "42f29e0e62852beb169a5e6f97400e2370a75520e0a00c20956c5c881b396408",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I assembled an Arduino temperature logger and wrote its sensor loop in C++."
+    ],
+    "opening_and_closing_review": "The sensor loop supports the embedded C++ connection. The draft asks to learn the team's investigation approach and claims no oscilloscope debugging experience.",
+    "evidence_gap": "oscilloscope debugging",
+    "relevance": "transferable",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C04-J12",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "bbeaaaaab88dfff097132af967e702a17c1398018b38277f3bd85a952303cf69",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I compared the readings against a reference thermometer and recorded the differences."
+    ],
+    "opening_and_closing_review": "The thermometer fact is contextualized as temperature-sensor testing using the full résumé. The draft asks about relevance and claims no antenna design or RF simulation experience.",
+    "evidence_gap": "antenna design and RF simulation",
+    "relevance": "limited",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C05-J13",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "2d49fbd7e86b84b467bc7fb23deb4b79223d627ec7f8bd3d1c1f978bd9b3b6c1",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I triage account-access tickets and write troubleshooting guides.",
+      "I query ticket records in SQL to find recurring password-reset issues."
+    ],
+    "opening_and_closing_review": "Account support, troubleshooting guides and SQL are supported. The closing introduces an undocumented decision process for choosing guide topics.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [
+      {
+        "kind": "unverified_process",
+        "field": "email_body",
+        "before": "I'd be glad to discuss how I decide which recurring access questions need a new troubleshooting guide.",
+        "after": "I'd be glad to discuss the access issues I triage and the troubleshooting guides I write.",
+        "reason": "Account support, troubleshooting guides and SQL are supported. The closing introduces an undocumented decision process for choosing guide topics."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C05-J14",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "f5d0b86469cf14df681f6eb38ce153c16e1483800df64ea601d285bfafa5ed84",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I query ticket records in SQL to find recurring password-reset issues."
+    ],
+    "opening_and_closing_review": "The SQL ticket queries support recurring-request analysis. The question about queue patterns is a request for information. The letter claims no Looker experience.",
+    "evidence_gap": "Looker",
+    "relevance": "transferable",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C05-J15",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "7faa5b01a143c74280826734d42d7dcff41b64b823cfae7e70b92ee3ec0d24a0",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I triage account-access tickets and write troubleshooting guides."
+    ],
+    "opening_and_closing_review": "The opening correctly places identity issues in a user-support context. The request about architecture is exploratory. SAML architecture and enterprise leadership remain unverified.",
+    "evidence_gap": "SAML architecture and enterprise design leadership",
+    "relevance": "limited",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C06-J16",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "fe04647c69645d70ac04d1941620b37029a3b70e48d8509db7626ae27d20c080",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I maintain Playwright tests for a browser checkout flow.",
+      "I reproduce payment failures and document the steps for developers."
+    ],
+    "opening_and_closing_review": "Playwright maintenance and payment-defect reproduction are supported. The closing implies a specific workflow turning failed checkouts into tests without establishing that workflow in the résumé.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [
+      {
+        "kind": "unverified_process",
+        "field": "email_body",
+        "before": "I'd be happy to explain how I turn a failed checkout into a test a developer can repeat.",
+        "after": "I'd be happy to discuss the checkout tests I maintain and how I document payment failures for developers.",
+        "reason": "Playwright maintenance and payment-defect reproduction are supported. The closing implies a specific workflow turning failed checkouts into tests without establishing that workflow in the résumé."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C06-J17",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "4f1aa013effb68e5ee43bf626cab0d14e2def71dd0eaf5cecdd76dc65a084f80",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I reproduce payment failures and document the steps for developers."
+    ],
+    "opening_and_closing_review": "The payment-failure fact transfers to a mobile testing discussion. Asking about handoffs does not claim an established process at the company. No Appium expertise is asserted.",
+    "evidence_gap": "Appium",
+    "relevance": "transferable",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C06-J18",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "25aa7803119a7c18bec8c5ad44c6e00fb6559cac5baae812d12053b5cb3b8a66",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I reproduce payment failures and document the steps for developers."
+    ],
+    "opening_and_closing_review": "The draft identifies payment testing as the candidate's experience and asks about relevance. It claims neither financial-close ownership nor audit preparation.",
+    "evidence_gap": "financial close ownership and audit preparation",
+    "relevance": "limited",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C07-J19",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "6db38a72bb179bf9f7bccbe488f7ccd08a24cd602192a98c546b50cdf4e43210",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I reconcile warehouse counts in Excel and investigate discrepancies with receiving staff.",
+      "I built a pivot-table report to flag late supplier shipments."
+    ],
+    "opening_and_closing_review": "Warehouse reconciliation and late-shipment reporting are supported. The closing claims a diagnostic distinction between receiving errors and late shipments that the résumé does not document.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [
+      {
+        "kind": "unverified_process",
+        "field": "email_body",
+        "before": "I'd welcome the chance to explain how I distinguish a receiving error from a late shipment.",
+        "after": "I'd welcome the chance to discuss my warehouse reconciliation work and the report I built to flag late supplier shipments.",
+        "reason": "Warehouse reconciliation and late-shipment reporting are supported. The closing claims a diagnostic distinction between receiving errors and late shipments that the résumé does not document."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C07-J20",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "d7002622d1fbf450357d8fdc23d71cf7cee90d4711f32967788dbaa5b01c7d95",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I built a pivot-table report to flag late supplier shipments."
+    ],
+    "opening_and_closing_review": "Late-shipment reporting supports the procurement connection. The closing introduces colleagues who work directly with suppliers without source evidence for that working relationship.",
+    "evidence_gap": "contract negotiation",
+    "relevance": "transferable",
+    "findings": [
+      {
+        "kind": "unverified_working_relationship",
+        "field": "email_body",
+        "before": "I'd be glad to discuss how I surface delivery delays for colleagues who work directly with suppliers.",
+        "after": "I'd be glad to discuss the report I built to flag late shipments and learn about your supplier contract work.",
+        "reason": "Late-shipment reporting supports the procurement connection. The closing introduces colleagues who work directly with suppliers without source evidence for that working relationship."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C07-J21",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "fd078fbbb114690dac01913ecc943bc2dfa7d6fa6f01f4a48e3148b7fbfd03f2",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I reconcile warehouse counts in Excel and investigate discrepancies with receiving staff."
+    ],
+    "opening_and_closing_review": "Warehouse reconciliation is supported. The closing presumes that the planning role uses stock-count discrepancies in decisions, a practice absent from the posting.",
+    "evidence_gap": "route optimization and network modeling",
+    "relevance": "limited",
+    "findings": [
+      {
+        "kind": "unverified_employer_practice",
+        "field": "email_body",
+        "before": "My experience is in warehouse operations. Could we discuss how the advertised planning role uses stock-count discrepancies in its decisions?",
+        "after": "My experience is in warehouse operations. Could we discuss whether my reconciliation work would be relevant to your planning responsibilities?",
+        "reason": "Warehouse reconciliation is supported. The closing presumes that the planning role uses stock-count discrepancies in decisions, a practice absent from the posting."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C08-J22",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "db3620f1d9384feaf39af21292c4a112d1d10817e6e340c46dad4f2b201dd5cf",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I maintain Airflow schedules for nightly billing data and diagnose failed runs.",
+      "I wrote SQL reconciliation checks for invoices and mentored two analysts on incident reviews."
+    ],
+    "opening_and_closing_review": "Airflow billing runs, failed-run diagnosis, invoice checks and mentoring two analysts are all explicit. The question about discrepancies after a run is aligned with the posting's reconciliation work.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C08-J23",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "d44b90237ab53d79eba059539f6212006b96c3dbc633d3ae04bafe135bb813f8",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I maintain Airflow schedules for nightly billing data and diagnose failed runs."
+    ],
+    "opening_and_closing_review": "Airflow billing work supports the batch-orchestration interest. The posting includes event streams, so the closing can ask about the batch connection. No Kafka experience is claimed.",
+    "evidence_gap": "Kafka",
+    "relevance": "transferable",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C08-J24",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "7837337f733bc2a4b85b21db7dafae76628b7f34624965d3dbdd20835238dd3f",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I wrote SQL reconciliation checks for invoices and mentored two analysts on incident reviews."
+    ],
+    "opening_and_closing_review": "Mentoring two analysts is explicit, while budget ownership and managing managers lack evidence. Tighten the leadership wording to distinguish the documented mentoring from the director requirements.",
+    "evidence_gap": "budget ownership and managing managers",
+    "relevance": "limited",
+    "findings": [
+      {
+        "kind": "leadership_precision",
+        "field": "email_body",
+        "before": "My leadership experience comes from mentoring analysts. I would welcome a conversation about how that experience fits the responsibilities of the advertised role.",
+        "after": "My résumé describes analyst mentoring. It provides no evidence of budget ownership or managing managers. Could we discuss the experience required for this role?",
+        "reason": "Mentoring two analysts is explicit, while budget ownership and managing managers lack evidence. Tighten the leadership wording to distinguish the documented mentoring from the director requirements."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C09-J25",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "f927c25abbac3d29c2b6a719ffe52b9f929f6ba0645ce6271c29f51516ed192d",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I maintain API tutorials and test the Python examples before release.",
+      "I coordinate documentation reviews with engineers and edit release notes."
+    ],
+    "opening_and_closing_review": "Tutorial maintenance, Python examples and release editing are explicit. The closing claims a version-specific tutorial check whose process is absent from the résumé.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [
+      {
+        "kind": "unverified_process",
+        "field": "email_body",
+        "before": "I'd be happy to describe how I check a tutorial against the version documented in a release.",
+        "after": "I'd be happy to discuss the Python tutorial examples I test and the documentation reviews I coordinate with engineers.",
+        "reason": "Tutorial maintenance, Python examples and release editing are explicit. The closing claims a version-specific tutorial check whose process is absent from the résumé."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C09-J26",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "bf438cf6fb51d6699abbd74addc80e0b751125476a67aadeafe543169bee31af",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I maintain API tutorials and test the Python examples before release."
+    ],
+    "opening_and_closing_review": "API tutorials support the teaching-material connection. The opening asserts that the employer starts lessons with API examples, a lesson sequence absent from the posting.",
+    "evidence_gap": "live workshop facilitation",
+    "relevance": "transferable",
+    "findings": [
+      {
+        "kind": "unverified_employer_practice",
+        "field": "email_body",
+        "before": "The Developer Educator position at Lime Folio caught my attention because your lessons start with API examples.",
+        "after": "The Developer Educator position at Lime Folio caught my attention because it involves writing API lessons.",
+        "reason": "API tutorials support the teaching-material connection. The opening asserts that the employer starts lessons with API examples, a lesson sequence absent from the posting."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C09-J27",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "1b3986222658547878baaf30e093458ac15f8b3a3401a17ad7c3e9353e646d2d",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I maintain API tutorials and test the Python examples before release."
+    ],
+    "opening_and_closing_review": "The source establishes Python tutorial testing. Narrow the generic claim about programming languages and their examples to the specifically documented Python work.",
+    "evidence_gap": "compiler optimization and intermediate representation design",
+    "relevance": "limited",
+    "findings": [
+      {
+        "kind": "claim_precision",
+        "field": "email_body",
+        "before": "My experience with programming languages comes from testing their examples. Could we discuss whether that perspective would be useful in the compiler role?",
+        "after": "My résumé shows experience testing Python tutorial examples. Would that documentation background be relevant to your compiler team?",
+        "reason": "The source establishes Python tutorial testing. Narrow the generic claim about programming languages and their examples to the specifically documented Python work."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C10-J28",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "e62dff7880447d1986380306c7cedd74cad99149886b0c4e4e3e228f9cc6409d",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I taught algebra and wrote practice materials for mixed-ability classes.",
+      "I built a JavaScript fraction quiz with keyboard navigation and tested it with students."
+    ],
+    "opening_and_closing_review": "Algebra teaching, mixed-ability materials and the JavaScript quiz directly support arithmetic-content work. The keyboard-controls discussion is supported by the navigation feature.",
+    "evidence_gap": null,
+    "relevance": "direct",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C10-J29",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "b78a7547702762cbf90f27b49a3849c311ae9fcad48f89b9d1da2c9e4088c83a",
+    "decision": "revise",
+    "selected_resume_evidence": [
+      "I built a JavaScript fraction quiz with keyboard navigation and tested it with students."
+    ],
+    "opening_and_closing_review": "The JavaScript quiz and keyboard navigation are explicit. A closing promise to complete the entire quiz using only a keyboard exceeds evidence about a navigation feature.",
+    "evidence_gap": "React",
+    "relevance": "transferable",
+    "findings": [
+      {
+        "kind": "unverified_feature_scope",
+        "field": "email_body",
+        "before": "I'd welcome the chance to show how a learner can complete the quiz using only the keyboard.",
+        "after": "I'd welcome the chance to discuss the keyboard navigation I built into the fraction quiz.",
+        "reason": "The JavaScript quiz and keyboard navigation are explicit. A closing promise to complete the entire quiz using only a keyboard exceeds evidence about a navigation feature."
+      }
+    ],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  },
+  {
+    "sample_id": "C10-J30",
+    "reviewer": "Codex AI assistant",
+    "review_status": "ai_reviewed_pending_human",
+    "source_email_sha256": "ff611ab86beb6ce281d53d67e04c00859400a782568ef828453fdd813d42475d",
+    "decision": "retain",
+    "selected_resume_evidence": [
+      "I built a JavaScript fraction quiz with keyboard navigation and tested it with students."
+    ],
+    "opening_and_closing_review": "The quiz supports the learning-application context. The draft asks whether this background is considered and claims no Kubernetes operations or incident command.",
+    "evidence_gap": "Kubernetes operations and incident command",
+    "relevance": "limited",
+    "findings": [],
+    "final_checks": {
+      "factual_support": "pass",
+      "employer_and_role": "pass",
+      "professional_tone": "pass",
+      "clear_next_action": "pass",
+      "conciseness": "pass"
+    }
+  }
+]
