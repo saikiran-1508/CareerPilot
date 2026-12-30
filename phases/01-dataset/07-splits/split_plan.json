@@ -1,0 +1,24 @@
+{
+  "version": "careerpilot-candidate-split-v1",
+  "group_by": "candidate_id",
+  "allocation_method": "explicit_candidate_assignments",
+  "rationale": "Six training candidates cover all four career categories; two candidates in each holdout leave six emails for each evaluation subset. Category coverage is limited by ten source candidates.",
+  "assignments": {
+    "train": [
+      "C01",
+      "C02",
+      "C05",
+      "C06",
+      "C08",
+      "C10"
+    ],
+    "validation": [
+      "C03",
+      "C09"
+    ],
+    "test": [
+      "C04",
+      "C07"
+    ]
+  }
+}
