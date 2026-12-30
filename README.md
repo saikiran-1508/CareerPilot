@@ -6,6 +6,8 @@ An AI engineering learning project about writing short, truthful job application
 
 ## What we found so far
 
+Phase 1.3 provides a cleaned working copy and a before-and-after audit of all 30 applications. Run the lesson to reproduce the audit and practice cleaning an example. [Phase 1.3 learning notes](phases/01-dataset/03-cleaning/NOTES.md)
+
 Phase 1.2 contains 30 original fictional application examples. Follow one candidate across three openings, rebuild the dataset and check your results. [Phase 1.2 learning notes](phases/01-dataset/02-pilot/NOTES.md)
 
 We inspected 1,162 rows of [ShashiVish/cover-letter-dataset](https://huggingface.co/datasets/ShashiVish/cover-letter-dataset). One letter claims a 20% sales increase without supporting evidence in its inputs. Another switches employers mid-letter. Of 349 test rows, 54 have letter text that also appears in training.
@@ -14,7 +16,7 @@ We will use this snapshot for exploration. Training and testing require reviewed
 
 ## Learning path
 
-Each numbered folder contains a guide, an exercise and a way to check your understanding. Phases 1.1 and 1.2 include reproducible results.
+Each numbered folder contains a guide, an exercise and a way to check your understanding. Phases 1.1 through 1.3 include reproducible results.
 
 | Guide | What you will learn | Progress |
 | --- | --- | --- |

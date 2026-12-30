@@ -18,7 +18,7 @@ The pilot includes ten cases at each match strength. The email bodies range from
 
 ## 1.3 · Clean a working copy
 
-Keep source data unchanged. Remove stray whitespace, keep technical terms like C++ intact and check duplicates. Preserve the distinction between missing experience and explicitly having no experience. Compare the counts before and after each cleaning step.
+We cleaned a working copy of the 30 applications and checked for formatting changes, duplicate applications and broken evidence links. All 30 already met the rules. The lesson includes an in-memory exercise using Eli's C++ project so you can see what happens to a messy record. [Phase 1.3 notes](03-cleaning/NOTES.md) · [Cleaned dataset](03-cleaning/pilot.cleaned.jsonl)
 
 ## 1.4 · Define the fields
 
