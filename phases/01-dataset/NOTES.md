@@ -2,7 +2,7 @@
 
 [Project home](../../README.md) · [Start the hands-on lesson](01-collection/NOTES.md) · [Next phase](../02-llm-fundamentals/NOTES.md)
 
-**Current progress** We collected and explored one public dataset. The remaining work concerns the data we will design for CareerPilot. The 30-example pilot is a proposal.
+**Current progress** We explored a public cover-letter dataset and created 30 original fictional application examples for CareerPilot. The references await human review.
 
 ## 1.1 · Collect and inspect a source
 
@@ -12,9 +12,9 @@ Read the [six-cell lesson](01-collection/NOTES.md), [source details](01-collecti
 
 ## 1.2 · Explore our pilot data
 
-Plan ten fictional candidates, each with three different openings. Vary the strength of the match. One graduate with a Python API project might fit a junior backend role, partially fit a data role and have little evidence for a senior cloud role.
+Rebuild the dataset from ten fictional résumés, thirty job postings and thirty draft references. Compare the same applicant across strong, partial and weak matches. [Follow the Phase 1.2 lesson](02-pilot/NOTES.md).
 
-Count examples per role, candidate type and match strength. Check word counts and blanks. If every candidate has an internship, add cases that rely only on course projects. Keep a change log so we can explain why a case was added.
+The pilot includes ten cases at each match strength. The email bodies range from 47 to 76 words. Each row includes the facts used in the email and a description of any material evidence gap. [Inspect the pilot records](02-pilot/pilot.jsonl).
 
 ## 1.3 · Clean a working copy
 
