@@ -1,5 +1,8 @@
 """Inspect the pinned tokenizer and decode each tokenization back to its input."""
 import json
+import os
+
+os.environ.setdefault("USE_TF", "0")
 from transformers import AutoTokenizer
 
 from download_model import HERE, MODEL_DIR, SPEC
@@ -20,7 +23,7 @@ def run():
         examples.append(row)
         print(repr(text), row["word_count"], "words", len(ids), "tokens")
         for token in row["tokens"]:
-            print(" ", token["id"], repr(token["piece"]))
+            print(" ", token["id"], ascii(token["piece"]))
     folder = HERE / "results"
     folder.mkdir(exist_ok=True)
     report = {"model": SPEC["model_id"], "revision": SPEC["revision"], "examples": examples}
