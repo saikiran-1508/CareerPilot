@@ -6,6 +6,8 @@ An AI engineering learning project about writing short, truthful job application
 
 ## What we found so far
 
+Phase 3 records full continuation generation with cache and token-budget experiments. The local model repeated résumé wording and failed the requested JSON email format in this run. The notes include measured timings, raw outputs and recovery from interrupted experiments. [Phase 3 learning notes](phases/03-inference/NOTES.md)
+
 Phase 2 contains CPU experiments with a pinned SmolLM2 model. Follow token IDs into embeddings and attention, inspect next-token probabilities, and reproduce the assistant-only loss calculation. [Phase 2 learning notes](phases/02-llm-fundamentals/NOTES.md)
 
 Phase 1.7 groups the reviewed pilot by candidate into 18 training, 6 validation and 6 test applications, with matching instruction sets. The notes explain membership, overlap checks and the limitations of two-candidate holdouts. [Phase 1.7 learning notes](phases/01-dataset/07-splits/NOTES.md)
@@ -26,14 +28,14 @@ We will use this snapshot for exploration. Training and testing require reviewed
 
 ## Learning path
 
-Each numbered folder contains a guide, an exercise and a way to check your understanding. Dataset phases 1.1 through 1.7 and the Phase 2 fundamentals experiments include reproducible results.
+Each numbered folder contains a guide, an exercise and a way to check your understanding. Dataset phases 1.1 through 1.7 and the Phase 2 and 3 experiments include recorded results and reproduction commands.
 
 | Guide | What you will learn | Progress |
 | --- | --- | --- |
 | [0 · Project design](phases/00-design/NOTES.md) | Define the task, the evidence and the failure cases. | Initial design |
 | [1 · Dataset preparation](phases/01-dataset/NOTES.md) | Inspect a public dataset and plan reviewed examples. | In progress |
 | [2 · LLM fundamentals](phases/02-llm-fundamentals/NOTES.md) | See how a model reads and predicts text. | Experiments completed |
-| [3 · Model inference](phases/03-inference/NOTES.md) | Run one model and record the settings. | Planned |
+| [3 · Model inference](phases/03-inference/NOTES.md) | Run one model and record the settings. | Experiments completed |
 | [4 · Baseline email generator](phases/04-baseline/NOTES.md) | Compare two ways to prompt the model. | Planned |
 | [5 · Context engineering](phases/05-context/NOTES.md) | Choose résumé facts that support the job requirements. | Planned |
 | [6 · Evaluation](phases/06-evaluation/NOTES.md) | Measure factuality, relevance and writing quality. | Planned |
