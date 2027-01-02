@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import platform
+from tempfile import NamedTemporaryFile
 
 from local_model import SPEC, generate_response, load_model
 from output_checks import assess_output
@@ -64,10 +65,18 @@ def main():
         "runs": results,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    temporary = args.output.with_suffix(args.output.suffix + ".tmp")
-    temporary.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
-                         encoding="utf-8", newline="\n")
-    temporary.replace(args.output)
+    with NamedTemporaryFile(dir=args.output.parent, delete=False) as staged:
+        temporary = Path(staged.name)
+        try:
+            staged.write((json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+        except OSError:
+            staged.close()
+            temporary.unlink(missing_ok=True)
+            raise
+    try:
+        temporary.replace(args.output)
+    finally:
+        temporary.unlink(missing_ok=True)
     print(f"Saved {args.output.name}", flush=True)
 
 

@@ -2,11 +2,20 @@
 import json
 
 
+def unique_keys(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate JSON field {key!r}")
+        result[key] = value
+    return result
+
+
 def assess_output(text, master):
     result = {"valid_json": False, "valid_email_object": False, "body_words": None,
               "issues": [], "parsed": None, "factual_review": "pending"}
     try:
-        parsed = json.loads(text)
+        parsed = json.loads(text, object_pairs_hook=unique_keys)
     except ValueError as exc:
         result["issues"].append(f"JSON parsing failed: {exc}")
         return result
