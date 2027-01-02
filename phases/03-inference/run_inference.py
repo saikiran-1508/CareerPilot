@@ -32,10 +32,13 @@ def main():
         parser.error("This lesson supports greedy CPU float32 generation")
     try:
         master, messages, hashes = load_example(sample)
+        print("Loading the verified local model...", flush=True)
         tokenizer, model, loading = load_model(settings["threads"])
+        print(f"Model loaded in {loading['load_seconds']} seconds.", flush=True)
         results = []
         for experiment in settings["experiments"]:
             limit = budget if experiment["budget"] == "full" else settings["short_max_new_tokens"]
+            print(f"Starting {experiment['name']} with a {limit}-token budget...", flush=True)
             result = generate_response(tokenizer, model, messages, limit, experiment["use_cache"])
             result["name"] = experiment["name"]
             result["checks"] = assess_output(result["generated_text"], master)
