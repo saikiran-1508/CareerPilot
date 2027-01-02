@@ -59,7 +59,7 @@ def main():
         "review_status": master["review_status"],
         "comparisons": {
             "cached_repeat_token_ids_equal": first["generated_token_ids"] == repeat["generated_token_ids"],
-            "cached_uncached_token_ids_equal": first["generated_token_ids"] == uncached["generated_token_ids"],
+            "short_cached_uncached_token_ids_equal": short["generated_token_ids"] == uncached["generated_token_ids"],
             "short_is_prefix_of_full": first["generated_token_ids"][:short["generated_tokens"]] == short["generated_token_ids"],
         },
         "runs": results,

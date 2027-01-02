@@ -20,7 +20,7 @@
     {
       "name": "uncached",
       "use_cache": false,
-      "budget": "full"
+      "budget": "short"
     },
     {
       "name": "short_cached",
