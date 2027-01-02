@@ -1,0 +1,31 @@
+{
+  "sample_id": "C01-J01",
+  "max_new_tokens": 256,
+  "short_max_new_tokens": 16,
+  "threads": 1,
+  "dtype": "float32",
+  "device": "cpu",
+  "do_sample": false,
+  "experiments": [
+    {
+      "name": "first_cached",
+      "use_cache": true,
+      "budget": "full"
+    },
+    {
+      "name": "repeat_cached",
+      "use_cache": true,
+      "budget": "full"
+    },
+    {
+      "name": "uncached",
+      "use_cache": false,
+      "budget": "full"
+    },
+    {
+      "name": "short_cached",
+      "use_cache": true,
+      "budget": "short"
+    }
+  ]
+}
